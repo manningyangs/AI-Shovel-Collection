@@ -11,6 +11,7 @@
 1. 目录、Skills 与通用 AI 工具适配,OpenAPI to MCP（把 OpenAPI API 暴露为 MCP 工具）,https://github.com/automation-ai-labs/mcp-link
 1. 目录、Skills 与通用 AI 工具适配,FastAPI MCP（把 FastAPI 接口暴露给 MCP）,https://github.com/tadata-org/fastapi_mcp
 1. 目录、Skills 与通用 AI 工具适配,WordPress MCP Adapter（把 WordPress Abilities 暴露为 MCP）,https://github.com/WordPress/mcp-adapter
+1. 目录、Skills 与通用 AI 工具适配,Orkas（本地桌面 Agent 工作流）,https://github.com/Orkas-AI/Orkas
 2. 浏览器、网页检索、抓取与自动化,Playwright MCP（浏览器控制与网页自动化）,https://github.com/microsoft/playwright-mcp
 2. 浏览器、网页检索、抓取与自动化,BrowserMCP（浏览器控制）,https://github.com/BrowserMCP/mcp
 2. 浏览器、网页检索、抓取与自动化,Firecrawl MCP Server（网页抓取与搜索，输出适合 LLM 的内容）,https://github.com/firecrawl/firecrawl-mcp-server

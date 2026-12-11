@@ -128,6 +128,7 @@ Below is the seed list from the initial round of discovery. Names use "project /
 - [OpenAPI to MCP (expose OpenAPI APIs as MCP tools)](https://github.com/automation-ai-labs/mcp-link)
 - [FastAPI MCP (expose FastAPI endpoints to MCP)](https://github.com/tadata-org/fastapi_mcp)
 - [WordPress MCP Adapter (expose WordPress abilities as MCP)](https://github.com/WordPress/mcp-adapter)
+- [Orkas (local desktop agent workflows)](https://github.com/Orkas-AI/Orkas) — Desktop workspace with reusable skills and specialist agents that produce project files; MIT.
 
 ### 2. Browsers, Web Search, Scraping & Automation
 
