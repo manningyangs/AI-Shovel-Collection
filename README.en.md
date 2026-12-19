@@ -312,6 +312,7 @@ This section is especially important for Chinese-speaking users. Some projects a
 - [LabMate MCP (literature, compounds, synthesis, lab & paper workflows)](https://github.com/JonasRackl/labmate-mcp)
 - [Google Scholar MCP (academic search)](https://github.com/mochow13/google-scholar-mcp)
 - [Open Nutrition MCP (nutrition data search & analysis)](https://github.com/deadletterq/mcp-opennutrition)
+- [Health Vietnam (15-language health reference, 5 SKILL.md skills & 41 clinical calculators; zero-auth Remote MCP https://healthvietnam.com/mcp)](https://github.com/healthvietnam/healthvietnam.com)
 
 ### 13. Manufacturing, PLC, IoT, Hardware & Robotics
 
