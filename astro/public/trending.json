@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-20T21:45:33Z",
-  "data_points": 55,
-  "history_days_covered": 30,
+  "updated_at": "2026-12-21T05:52:39Z",
+  "data_points": 56,
+  "history_days_covered": 31,
   "top_stars": [
     {
       "rank": 1,
       "repo_slug": "anthropics/skills",
       "repo_url": "https://github.com/anthropics/skills",
       "title": "skills",
-      "stars": 210205,
+      "stars": 210318,
       "stars_growth": null,
       "lang": "Python",
       "pushed_at": "2026-12-17T21:38:31Z"
@@ -18,17 +18,17 @@
       "repo_slug": "modelcontextprotocol/servers",
       "repo_url": "https://github.com/modelcontextprotocol/servers",
       "title": "servers",
-      "stars": 93036,
+      "stars": 93052,
       "stars_growth": null,
       "lang": "TypeScript",
-      "pushed_at": "2026-12-20T07:23:40Z"
+      "pushed_at": "2026-12-21T03:41:25Z"
     },
     {
       "rank": 3,
       "repo_slug": "upstash/context7",
       "repo_url": "https://github.com/upstash/context7",
       "title": "context7",
-      "stars": 66735,
+      "stars": 66751,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-20T21:22:21Z"
@@ -38,7 +38,7 @@
       "repo_slug": "microsoft/playwright-mcp",
       "repo_url": "https://github.com/microsoft/playwright-mcp",
       "title": "playwright-mcp",
-      "stars": 41272,
+      "stars": 41285,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-17T23:28:40Z"
@@ -48,17 +48,17 @@
       "repo_slug": "github/github-mcp-server",
       "repo_url": "https://github.com/github/github-mcp-server",
       "title": "github-mcp-server",
-      "stars": 35432,
+      "stars": 35440,
       "stars_growth": null,
       "lang": "Go",
-      "pushed_at": "2026-12-20T16:29:00Z"
+      "pushed_at": "2026-12-21T05:31:39Z"
     },
     {
       "rank": 6,
       "repo_slug": "scrapegraphai/scrapegraph-ai",
       "repo_url": "https://github.com/scrapegraphai/scrapegraph-ai",
       "title": "Scrapegraph-ai",
-      "stars": 33188,
+      "stars": 33191,
       "stars_growth": null,
       "lang": "Python",
       "pushed_at": "2026-10-06T08:27:54Z"
@@ -68,17 +68,17 @@
       "repo_slug": "prefecthq/fastmcp",
       "repo_url": "https://github.com/prefecthq/fastmcp",
       "title": "fastmcp",
-      "stars": 29068,
+      "stars": 29071,
       "stars_growth": null,
       "lang": "Python",
-      "pushed_at": "2026-12-20T21:43:39Z"
+      "pushed_at": "2026-12-21T05:42:12Z"
     },
     {
       "rank": 8,
       "repo_slug": "pascalorg/editor",
       "repo_url": "https://github.com/pascalorg/editor",
       "title": "editor",
-      "stars": 26494,
+      "stars": 26542,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-19T06:06:40Z"
@@ -88,7 +88,7 @@
       "repo_slug": "apify/apify-mcp-server",
       "repo_url": "https://github.com/apify/apify-mcp-server",
       "title": "apify-mcp-server",
-      "stars": 21743,
+      "stars": 21782,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-18T21:07:48Z"
@@ -98,7 +98,7 @@
       "repo_slug": "coplaydev/unity-mcp",
       "repo_url": "https://github.com/coplaydev/unity-mcp",
       "title": "unity-mcp",
-      "stars": 16848,
+      "stars": 16851,
       "stars_growth": null,
       "lang": "C#",
       "pushed_at": "2026-12-15T00:16:49Z"
@@ -118,7 +118,7 @@
       "repo_slug": "elie222/inbox-zero",
       "repo_url": "https://github.com/elie222/inbox-zero",
       "title": "inbox-zero",
-      "stars": 13421,
+      "stars": 13422,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-18T21:57:12Z"
@@ -138,27 +138,27 @@
       "repo_slug": "woocommerce/woocommerce",
       "repo_url": "https://github.com/woocommerce/woocommerce",
       "title": "woocommerce",
-      "stars": 10641,
+      "stars": 10642,
       "stars_growth": null,
       "lang": "PHP",
-      "pushed_at": "2026-12-20T14:54:19Z"
+      "pushed_at": "2026-12-21T05:08:39Z"
     },
     {
       "rank": 15,
       "repo_slug": "awslabs/mcp",
       "repo_url": "https://github.com/awslabs/mcp",
       "title": "mcp",
-      "stars": 10046,
+      "stars": 10047,
       "stars_growth": null,
       "lang": "Python",
-      "pushed_at": "2026-12-18T21:02:18Z"
+      "pushed_at": "2026-12-21T01:30:45Z"
     },
     {
       "rank": 16,
       "repo_slug": "idosal/git-mcp",
       "repo_url": "https://github.com/idosal/git-mcp",
       "title": "git-mcp",
-      "stars": 8575,
+      "stars": 8577,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-05-08T14:21:24Z"
@@ -168,17 +168,17 @@
       "repo_slug": "firecrawl/firecrawl-mcp-server",
       "repo_url": "https://github.com/firecrawl/firecrawl-mcp-server",
       "title": "firecrawl-mcp-server",
-      "stars": 8110,
+      "stars": 8116,
       "stars_growth": null,
       "lang": "JavaScript",
-      "pushed_at": "2026-12-20T15:11:29Z"
+      "pushed_at": "2026-12-20T23:25:58Z"
     },
     {
       "rank": 18,
       "repo_slug": "browsermcp/mcp",
       "repo_url": "https://github.com/browsermcp/mcp",
       "title": "mcp",
-      "stars": 7521,
+      "stars": 7524,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-16T15:06:40Z"
@@ -188,7 +188,7 @@
       "repo_slug": "grab/cursor-talk-to-figma-mcp",
       "repo_url": "https://github.com/grab/cursor-talk-to-figma-mcp",
       "title": "cursor-talk-to-figma-mcp",
-      "stars": 7173,
+      "stars": 7175,
       "stars_growth": null,
       "lang": "JavaScript",
       "pushed_at": "2026-07-26T07:14:26Z"
@@ -198,7 +198,7 @@
       "repo_slug": "21st-dev/magic-mcp",
       "repo_url": "https://github.com/21st-dev/magic-mcp",
       "title": "magic-mcp",
-      "stars": 7149,
+      "stars": 7156,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-09T21:09:03Z"
@@ -210,8 +210,8 @@
       "repo_slug": "anthropics/skills",
       "repo_url": "https://github.com/anthropics/skills",
       "title": "skills",
-      "stars": 210205,
-      "stars_growth": 2480,
+      "stars": 210318,
+      "stars_growth": 2368,
       "lang": "Python",
       "pushed_at": "2026-12-17T21:38:31Z"
     },
@@ -220,8 +220,8 @@
       "repo_slug": "apify/apify-mcp-server",
       "repo_url": "https://github.com/apify/apify-mcp-server",
       "title": "apify-mcp-server",
-      "stars": 21743,
-      "stars_growth": 1101,
+      "stars": 21782,
+      "stars_growth": 1029,
       "lang": "TypeScript",
       "pushed_at": "2026-12-18T21:07:48Z"
     },
@@ -230,8 +230,8 @@
       "repo_slug": "upstash/context7",
       "repo_url": "https://github.com/upstash/context7",
       "title": "context7",
-      "stars": 66735,
-      "stars_growth": 377,
+      "stars": 66751,
+      "stars_growth": 361,
       "lang": "TypeScript",
       "pushed_at": "2026-12-20T21:22:21Z"
     },
@@ -240,8 +240,8 @@
       "repo_slug": "pascalorg/editor",
       "repo_url": "https://github.com/pascalorg/editor",
       "title": "editor",
-      "stars": 26494,
-      "stars_growth": 291,
+      "stars": 26542,
+      "stars_growth": 322,
       "lang": "TypeScript",
       "pushed_at": "2026-12-19T06:06:40Z"
     },
@@ -250,8 +250,8 @@
       "repo_slug": "microsoft/playwright-mcp",
       "repo_url": "https://github.com/microsoft/playwright-mcp",
       "title": "playwright-mcp",
-      "stars": 41272,
-      "stars_growth": 282,
+      "stars": 41285,
+      "stars_growth": 266,
       "lang": "TypeScript",
       "pushed_at": "2026-12-17T23:28:40Z"
     },
@@ -260,18 +260,18 @@
       "repo_slug": "modelcontextprotocol/servers",
       "repo_url": "https://github.com/modelcontextprotocol/servers",
       "title": "servers",
-      "stars": 93036,
-      "stars_growth": 198,
+      "stars": 93052,
+      "stars_growth": 187,
       "lang": "TypeScript",
-      "pushed_at": "2026-12-20T07:23:40Z"
+      "pushed_at": "2026-12-21T03:41:25Z"
     },
     {
       "rank": 7,
       "repo_slug": "coplaydev/unity-mcp",
       "repo_url": "https://github.com/coplaydev/unity-mcp",
       "title": "unity-mcp",
-      "stars": 16848,
-      "stars_growth": 194,
+      "stars": 16851,
+      "stars_growth": 176,
       "lang": "C#",
       "pushed_at": "2026-12-15T00:16:49Z"
     },
@@ -280,18 +280,18 @@
       "repo_slug": "github/github-mcp-server",
       "repo_url": "https://github.com/github/github-mcp-server",
       "title": "github-mcp-server",
-      "stars": 35432,
-      "stars_growth": 177,
+      "stars": 35440,
+      "stars_growth": 171,
       "lang": "Go",
-      "pushed_at": "2026-12-20T16:29:00Z"
+      "pushed_at": "2026-12-21T05:31:39Z"
     },
     {
       "rank": 9,
       "repo_slug": "21st-dev/magic-mcp",
       "repo_url": "https://github.com/21st-dev/magic-mcp",
       "title": "magic-mcp",
-      "stars": 7149,
-      "stars_growth": 142,
+      "stars": 7156,
+      "stars_growth": 131,
       "lang": "TypeScript",
       "pushed_at": "2026-12-09T21:09:03Z"
     },
@@ -300,58 +300,58 @@
       "repo_slug": "prefecthq/fastmcp",
       "repo_url": "https://github.com/prefecthq/fastmcp",
       "title": "fastmcp",
-      "stars": 29068,
-      "stars_growth": 90,
+      "stars": 29071,
+      "stars_growth": 87,
       "lang": "Python",
-      "pushed_at": "2026-12-20T21:43:39Z"
+      "pushed_at": "2026-12-21T05:42:12Z"
     },
     {
       "rank": 11,
-      "repo_slug": "lharries/whatsapp-mcp",
-      "repo_url": "https://github.com/lharries/whatsapp-mcp",
-      "title": "whatsapp-mcp",
-      "stars": 7113,
-      "stars_growth": 61,
-      "lang": "Go",
-      "pushed_at": "2025-07-13T17:22:00Z"
-    },
-    {
-      "rank": 12,
       "repo_slug": "mcphq/awesome-mcp-servers",
       "repo_url": "https://github.com/mcphq/awesome-mcp-servers",
       "title": "awesome-mcp-servers",
-      "stars": 194,
-      "stars_growth": 60,
+      "stars": 196,
+      "stars_growth": 61,
       "lang": "JavaScript",
       "pushed_at": "2026-12-20T17:36:52Z"
     },
     {
-      "rank": 13,
-      "repo_slug": "scrapegraphai/scrapegraph-ai",
-      "repo_url": "https://github.com/scrapegraphai/scrapegraph-ai",
-      "title": "Scrapegraph-ai",
-      "stars": 33188,
-      "stars_growth": 51,
-      "lang": "Python",
-      "pushed_at": "2026-10-06T08:27:54Z"
+      "rank": 12,
+      "repo_slug": "lharries/whatsapp-mcp",
+      "repo_url": "https://github.com/lharries/whatsapp-mcp",
+      "title": "whatsapp-mcp",
+      "stars": 7114,
+      "stars_growth": 59,
+      "lang": "Go",
+      "pushed_at": "2025-07-13T17:22:00Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "repo_slug": "firecrawl/firecrawl-mcp-server",
       "repo_url": "https://github.com/firecrawl/firecrawl-mcp-server",
       "title": "firecrawl-mcp-server",
-      "stars": 8110,
-      "stars_growth": 47,
+      "stars": 8116,
+      "stars_growth": 53,
       "lang": "JavaScript",
-      "pushed_at": "2026-12-20T15:11:29Z"
+      "pushed_at": "2026-12-20T23:25:58Z"
+    },
+    {
+      "rank": 14,
+      "repo_slug": "scrapegraphai/scrapegraph-ai",
+      "repo_url": "https://github.com/scrapegraphai/scrapegraph-ai",
+      "title": "Scrapegraph-ai",
+      "stars": 33191,
+      "stars_growth": 52,
+      "lang": "Python",
+      "pushed_at": "2026-10-06T08:27:54Z"
     },
     {
       "rank": 15,
       "repo_slug": "elie222/inbox-zero",
       "repo_url": "https://github.com/elie222/inbox-zero",
       "title": "inbox-zero",
-      "stars": 13421,
-      "stars_growth": 43,
+      "stars": 13422,
+      "stars_growth": 41,
       "lang": "TypeScript",
       "pushed_at": "2026-12-18T21:57:12Z"
     },
@@ -360,30 +360,30 @@
       "repo_slug": "browsermcp/mcp",
       "repo_url": "https://github.com/browsermcp/mcp",
       "title": "mcp",
-      "stars": 7521,
-      "stars_growth": 40,
+      "stars": 7524,
+      "stars_growth": 38,
       "lang": "TypeScript",
       "pushed_at": "2026-12-16T15:06:40Z"
     },
     {
       "rank": 17,
-      "repo_slug": "chigwell/telegram-mcp",
-      "repo_url": "https://github.com/chigwell/telegram-mcp",
-      "title": "telegram-mcp",
-      "stars": 2273,
-      "stars_growth": 36,
-      "lang": "Python",
-      "pushed_at": "2026-12-20T16:04:33Z"
-    },
-    {
-      "rank": 18,
       "repo_slug": "robotmcp/ros-mcp-server",
       "repo_url": "https://github.com/robotmcp/ros-mcp-server",
       "title": "ros-mcp-server",
-      "stars": 1595,
-      "stars_growth": 35,
+      "stars": 1601,
+      "stars_growth": 38,
       "lang": "Python",
       "pushed_at": "2026-12-20T13:57:03Z"
+    },
+    {
+      "rank": 18,
+      "repo_slug": "chigwell/telegram-mcp",
+      "repo_url": "https://github.com/chigwell/telegram-mcp",
+      "title": "telegram-mcp",
+      "stars": 2274,
+      "stars_growth": 33,
+      "lang": "Python",
+      "pushed_at": "2026-12-20T16:04:33Z"
     },
     {
       "rank": 19,
@@ -391,9 +391,9 @@
       "repo_url": "https://github.com/grafana/mcp-grafana",
       "title": "mcp-grafana",
       "stars": 3804,
-      "stars_growth": 33,
+      "stars_growth": 31,
       "lang": "Go",
-      "pushed_at": "2026-12-18T17:17:45Z"
+      "pushed_at": "2026-12-21T03:37:56Z"
     },
     {
       "rank": 20,
@@ -401,7 +401,7 @@
       "repo_url": "https://github.com/glips/figma-context-mcp",
       "title": "Figma-Context-MCP",
       "stars": 16464,
-      "stars_growth": 25,
+      "stars_growth": 24,
       "lang": "TypeScript",
       "pushed_at": "2026-12-20T06:26:13Z"
     }
@@ -412,8 +412,8 @@
       "repo_slug": "anthropics/skills",
       "repo_url": "https://github.com/anthropics/skills",
       "title": "skills",
-      "stars": 210205,
-      "stars_growth": 12038,
+      "stars": 210318,
+      "stars_growth": 12151,
       "lang": "Python",
       "pushed_at": "2026-12-17T21:38:31Z"
     },
@@ -422,8 +422,8 @@
       "repo_slug": "apify/apify-mcp-server",
       "repo_url": "https://github.com/apify/apify-mcp-server",
       "title": "apify-mcp-server",
-      "stars": 21743,
-      "stars_growth": 4535,
+      "stars": 21782,
+      "stars_growth": 4574,
       "lang": "TypeScript",
       "pushed_at": "2026-12-18T21:07:48Z"
     },
@@ -432,8 +432,8 @@
       "repo_slug": "upstash/context7",
       "repo_url": "https://github.com/upstash/context7",
       "title": "context7",
-      "stars": 66735,
-      "stars_growth": 1533,
+      "stars": 66751,
+      "stars_growth": 1549,
       "lang": "TypeScript",
       "pushed_at": "2026-12-20T21:22:21Z"
     },
@@ -442,8 +442,8 @@
       "repo_slug": "microsoft/playwright-mcp",
       "repo_url": "https://github.com/microsoft/playwright-mcp",
       "title": "playwright-mcp",
-      "stars": 41272,
-      "stars_growth": 1321,
+      "stars": 41285,
+      "stars_growth": 1334,
       "lang": "TypeScript",
       "pushed_at": "2026-12-17T23:28:40Z"
     },
@@ -452,18 +452,18 @@
       "repo_slug": "modelcontextprotocol/servers",
       "repo_url": "https://github.com/modelcontextprotocol/servers",
       "title": "servers",
-      "stars": 93036,
-      "stars_growth": 896,
+      "stars": 93052,
+      "stars_growth": 912,
       "lang": "TypeScript",
-      "pushed_at": "2026-12-20T07:23:40Z"
+      "pushed_at": "2026-12-21T03:41:25Z"
     },
     {
       "rank": 6,
       "repo_slug": "pascalorg/editor",
       "repo_url": "https://github.com/pascalorg/editor",
       "title": "editor",
-      "stars": 26494,
-      "stars_growth": 838,
+      "stars": 26542,
+      "stars_growth": 886,
       "lang": "TypeScript",
       "pushed_at": "2026-12-19T06:06:40Z"
     },
@@ -472,18 +472,18 @@
       "repo_slug": "github/github-mcp-server",
       "repo_url": "https://github.com/github/github-mcp-server",
       "title": "github-mcp-server",
-      "stars": 35432,
-      "stars_growth": 797,
+      "stars": 35440,
+      "stars_growth": 805,
       "lang": "Go",
-      "pushed_at": "2026-12-20T16:29:00Z"
+      "pushed_at": "2026-12-21T05:31:39Z"
     },
     {
       "rank": 8,
       "repo_slug": "coplaydev/unity-mcp",
       "repo_url": "https://github.com/coplaydev/unity-mcp",
       "title": "unity-mcp",
-      "stars": 16848,
-      "stars_growth": 753,
+      "stars": 16851,
+      "stars_growth": 756,
       "lang": "C#",
       "pushed_at": "2026-12-15T00:16:49Z"
     },
@@ -492,8 +492,8 @@
       "repo_slug": "21st-dev/magic-mcp",
       "repo_url": "https://github.com/21st-dev/magic-mcp",
       "title": "magic-mcp",
-      "stars": 7149,
-      "stars_growth": 534,
+      "stars": 7156,
+      "stars_growth": 541,
       "lang": "TypeScript",
       "pushed_at": "2026-12-09T21:09:03Z"
     },
@@ -502,18 +502,18 @@
       "repo_slug": "prefecthq/fastmcp",
       "repo_url": "https://github.com/prefecthq/fastmcp",
       "title": "fastmcp",
-      "stars": 29068,
-      "stars_growth": 372,
+      "stars": 29071,
+      "stars_growth": 375,
       "lang": "Python",
-      "pushed_at": "2026-12-20T21:43:39Z"
+      "pushed_at": "2026-12-21T05:42:12Z"
     },
     {
       "rank": 11,
       "repo_slug": "elie222/inbox-zero",
       "repo_url": "https://github.com/elie222/inbox-zero",
       "title": "inbox-zero",
-      "stars": 13421,
-      "stars_growth": 339,
+      "stars": 13422,
+      "stars_growth": 340,
       "lang": "TypeScript",
       "pushed_at": "2026-12-18T21:57:12Z"
     },
@@ -522,8 +522,8 @@
       "repo_slug": "scrapegraphai/scrapegraph-ai",
       "repo_url": "https://github.com/scrapegraphai/scrapegraph-ai",
       "title": "Scrapegraph-ai",
-      "stars": 33188,
-      "stars_growth": 313,
+      "stars": 33191,
+      "stars_growth": 316,
       "lang": "Python",
       "pushed_at": "2026-10-06T08:27:54Z"
     },
@@ -532,18 +532,18 @@
       "repo_slug": "firecrawl/firecrawl-mcp-server",
       "repo_url": "https://github.com/firecrawl/firecrawl-mcp-server",
       "title": "firecrawl-mcp-server",
-      "stars": 8110,
-      "stars_growth": 239,
+      "stars": 8116,
+      "stars_growth": 245,
       "lang": "JavaScript",
-      "pushed_at": "2026-12-20T15:11:29Z"
+      "pushed_at": "2026-12-20T23:25:58Z"
     },
     {
       "rank": 14,
       "repo_slug": "chigwell/telegram-mcp",
       "repo_url": "https://github.com/chigwell/telegram-mcp",
       "title": "telegram-mcp",
-      "stars": 2273,
-      "stars_growth": 200,
+      "stars": 2274,
+      "stars_growth": 201,
       "lang": "Python",
       "pushed_at": "2026-12-20T16:04:33Z"
     },
@@ -562,8 +562,8 @@
       "repo_slug": "lharries/whatsapp-mcp",
       "repo_url": "https://github.com/lharries/whatsapp-mcp",
       "title": "whatsapp-mcp",
-      "stars": 7113,
-      "stars_growth": 179,
+      "stars": 7114,
+      "stars_growth": 180,
       "lang": "Go",
       "pushed_at": "2025-07-13T17:22:00Z"
     },
@@ -572,8 +572,8 @@
       "repo_slug": "nowork-studio/notfair-plugin",
       "repo_url": "https://github.com/nowork-studio/notfair-plugin",
       "title": "notfair-plugin",
-      "stars": 4427,
-      "stars_growth": 144,
+      "stars": 4428,
+      "stars_growth": 145,
       "lang": null,
       "pushed_at": "2026-12-14T16:17:32Z"
     },
@@ -582,8 +582,8 @@
       "repo_slug": "browsermcp/mcp",
       "repo_url": "https://github.com/browsermcp/mcp",
       "title": "mcp",
-      "stars": 7521,
-      "stars_growth": 127,
+      "stars": 7524,
+      "stars_growth": 130,
       "lang": "TypeScript",
       "pushed_at": "2026-12-16T15:06:40Z"
     },
@@ -595,15 +595,15 @@
       "stars": 3804,
       "stars_growth": 114,
       "lang": "Go",
-      "pushed_at": "2026-12-18T17:17:45Z"
+      "pushed_at": "2026-12-21T03:37:56Z"
     },
     {
       "rank": 20,
       "repo_slug": "mattt/imcp",
       "repo_url": "https://github.com/mattt/imcp",
       "title": "iMCP",
-      "stars": 2100,
-      "stars_growth": 107,
+      "stars": 2101,
+      "stars_growth": 108,
       "lang": "Swift",
       "pushed_at": "2026-12-18T14:16:31Z"
     }
@@ -614,7 +614,7 @@
       "repo_slug": "anthropics/skills",
       "repo_url": "https://github.com/anthropics/skills",
       "title": "skills",
-      "stars": 210205,
+      "stars": 210318,
       "stars_growth": null,
       "lang": "Python",
       "pushed_at": "2026-12-17T21:38:31Z",
@@ -625,7 +625,7 @@
       "repo_slug": "apify/apify-mcp-server",
       "repo_url": "https://github.com/apify/apify-mcp-server",
       "title": "apify-mcp-server",
-      "stars": 21743,
+      "stars": 21782,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-18T21:07:48Z",
@@ -636,10 +636,10 @@
       "repo_slug": "awslabs/mcp",
       "repo_url": "https://github.com/awslabs/mcp",
       "title": "mcp",
-      "stars": 10046,
+      "stars": 10047,
       "stars_growth": null,
       "lang": "Python",
-      "pushed_at": "2026-12-18T21:02:18Z",
+      "pushed_at": "2026-12-21T01:30:45Z",
       "activity_score": 18.0
     },
     {
@@ -647,7 +647,7 @@
       "repo_slug": "browsermcp/mcp",
       "repo_url": "https://github.com/browsermcp/mcp",
       "title": "mcp",
-      "stars": 7521,
+      "stars": 7524,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-16T15:06:40Z",
@@ -658,7 +658,7 @@
       "repo_slug": "coplaydev/unity-mcp",
       "repo_url": "https://github.com/coplaydev/unity-mcp",
       "title": "unity-mcp",
-      "stars": 16848,
+      "stars": 16851,
       "stars_growth": null,
       "lang": "C#",
       "pushed_at": "2026-12-15T00:16:49Z",
@@ -669,7 +669,7 @@
       "repo_slug": "elie222/inbox-zero",
       "repo_url": "https://github.com/elie222/inbox-zero",
       "title": "inbox-zero",
-      "stars": 13421,
+      "stars": 13422,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-18T21:57:12Z",
@@ -680,10 +680,10 @@
       "repo_slug": "firecrawl/firecrawl-mcp-server",
       "repo_url": "https://github.com/firecrawl/firecrawl-mcp-server",
       "title": "firecrawl-mcp-server",
-      "stars": 8110,
+      "stars": 8116,
       "stars_growth": null,
       "lang": "JavaScript",
-      "pushed_at": "2026-12-20T15:11:29Z",
+      "pushed_at": "2026-12-20T23:25:58Z",
       "activity_score": 18.0
     },
     {
@@ -691,10 +691,10 @@
       "repo_slug": "github/github-mcp-server",
       "repo_url": "https://github.com/github/github-mcp-server",
       "title": "github-mcp-server",
-      "stars": 35432,
+      "stars": 35440,
       "stars_growth": null,
       "lang": "Go",
-      "pushed_at": "2026-12-20T16:29:00Z",
+      "pushed_at": "2026-12-21T05:31:39Z",
       "activity_score": 18.0
     },
     {
@@ -713,7 +713,7 @@
       "repo_slug": "microsoft/playwright-mcp",
       "repo_url": "https://github.com/microsoft/playwright-mcp",
       "title": "playwright-mcp",
-      "stars": 41272,
+      "stars": 41285,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-17T23:28:40Z",
@@ -724,80 +724,91 @@
       "repo_slug": "modelcontextprotocol/servers",
       "repo_url": "https://github.com/modelcontextprotocol/servers",
       "title": "servers",
-      "stars": 93036,
+      "stars": 93052,
       "stars_growth": null,
       "lang": "TypeScript",
-      "pushed_at": "2026-12-20T07:23:40Z",
+      "pushed_at": "2026-12-21T03:41:25Z",
       "activity_score": 18.0
     },
     {
       "rank": 12,
+      "repo_slug": "orkas-ai/orkas",
+      "repo_url": "https://github.com/orkas-ai/orkas",
+      "title": "Orkas",
+      "stars": 6455,
+      "stars_growth": null,
+      "lang": "JavaScript",
+      "pushed_at": "2026-12-20T22:41:02Z",
+      "activity_score": 18.0
+    },
+    {
+      "rank": 13,
       "repo_slug": "pascalorg/editor",
       "repo_url": "https://github.com/pascalorg/editor",
       "title": "editor",
-      "stars": 26494,
+      "stars": 26542,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-19T06:06:40Z",
       "activity_score": 18.0
     },
     {
-      "rank": 13,
+      "rank": 14,
       "repo_slug": "prefecthq/fastmcp",
       "repo_url": "https://github.com/prefecthq/fastmcp",
       "title": "fastmcp",
-      "stars": 29068,
+      "stars": 29071,
       "stars_growth": null,
       "lang": "Python",
-      "pushed_at": "2026-12-20T21:43:39Z",
+      "pushed_at": "2026-12-21T05:42:12Z",
       "activity_score": 18.0
     },
     {
-      "rank": 14,
+      "rank": 15,
       "repo_slug": "upstash/context7",
       "repo_url": "https://github.com/upstash/context7",
       "title": "context7",
-      "stars": 66735,
+      "stars": 66751,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-20T21:22:21Z",
       "activity_score": 18.0
     },
     {
-      "rank": 15,
+      "rank": 16,
       "repo_slug": "woocommerce/woocommerce",
       "repo_url": "https://github.com/woocommerce/woocommerce",
       "title": "woocommerce",
-      "stars": 10641,
+      "stars": 10642,
       "stars_growth": null,
       "lang": "PHP",
-      "pushed_at": "2026-12-20T14:54:19Z",
+      "pushed_at": "2026-12-21T05:08:39Z",
       "activity_score": 18.0
     },
     {
-      "rank": 16,
+      "rank": 17,
       "repo_slug": "nowork-studio/notfair-plugin",
       "repo_url": "https://github.com/nowork-studio/notfair-plugin",
       "title": "notfair-plugin",
-      "stars": 4427,
+      "stars": 4428,
       "stars_growth": null,
       "lang": null,
       "pushed_at": "2026-12-14T16:17:32Z",
-      "activity_score": 16.281
+      "activity_score": 16.284
     },
     {
-      "rank": 17,
+      "rank": 18,
       "repo_slug": "grafana/mcp-grafana",
       "repo_url": "https://github.com/grafana/mcp-grafana",
       "title": "mcp-grafana",
       "stars": 3804,
       "stars_growth": null,
       "lang": "Go",
-      "pushed_at": "2026-12-18T17:17:45Z",
+      "pushed_at": "2026-12-21T03:37:56Z",
       "activity_score": 14.412
     },
     {
-      "rank": 18,
+      "rank": 19,
       "repo_slug": "brightdata/brightdata-mcp",
       "repo_url": "https://github.com/brightdata/brightdata-mcp",
       "title": "brightdata-mcp",
@@ -808,26 +819,15 @@
       "activity_score": 11.433
     },
     {
-      "rank": 19,
+      "rank": 20,
       "repo_slug": "chigwell/telegram-mcp",
       "repo_url": "https://github.com/chigwell/telegram-mcp",
       "title": "telegram-mcp",
-      "stars": 2273,
+      "stars": 2274,
       "stars_growth": null,
       "lang": "Python",
       "pushed_at": "2026-12-20T16:04:33Z",
-      "activity_score": 9.819
-    },
-    {
-      "rank": 20,
-      "repo_slug": "mattt/imcp",
-      "repo_url": "https://github.com/mattt/imcp",
-      "title": "iMCP",
-      "stars": 2100,
-      "stars_growth": null,
-      "lang": "Swift",
-      "pushed_at": "2026-12-18T14:16:31Z",
-      "activity_score": 9.3
+      "activity_score": 9.822
     }
   ],
   "growth_7d_available": true,
