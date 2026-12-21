@@ -313,6 +313,7 @@
 - [LabMate MCP（文献、化合物、合成、实验室与论文工作流）](https://github.com/JonasRackl/labmate-mcp)
 - [Google Scholar MCP（学术搜索）](https://github.com/mochow13/google-scholar-mcp)
 - [Open Nutrition MCP（营养数据检索和分析）](https://github.com/deadletterq/mcp-opennutrition)
+- [Health Vietnam（15 语种循证健康百科、5 个 SKILL.md 技能与 41 个临床计算器；零鉴权远程 MCP https://healthvietnam.com/mcp）](https://github.com/healthvietnam/healthvietnam.com)
 
 ### 13. 工业制造、PLC、IoT、硬件与机器人
 
