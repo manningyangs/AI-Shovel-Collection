@@ -128,6 +128,7 @@
 - [OpenAPI to MCP（把 OpenAPI API 暴露为 MCP 工具）](https://github.com/automation-ai-labs/mcp-link)
 - [FastAPI MCP（把 FastAPI 接口暴露给 MCP）](https://github.com/tadata-org/fastapi_mcp)
 - [WordPress MCP Adapter（把 WordPress Abilities 暴露为 MCP）](https://github.com/WordPress/mcp-adapter)
+- [Orkas（本地桌面 Agent 工作流）](https://github.com/Orkas-AI/Orkas) — 本地桌面工作区，可复用 Skill，并协调专业 Agent 交付项目文件；MIT。
 
 ### 2. 浏览器、网页检索、抓取与自动化
 
