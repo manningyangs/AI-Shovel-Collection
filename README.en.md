@@ -282,6 +282,7 @@ This section is especially important for Chinese-speaking users. Some projects a
 - [YouTube MCP (channels, videos, playlists)](https://github.com/tubeagentkit/youtube-mcp)
 - [Unsplash MCP (image search)](https://github.com/hellokaton/unsplash-mcp-server)
 - [VideoDB Agent Toolkit (video database tools)](https://github.com/video-db/agent-toolkit)
+- [Magic Hour MCP (image, video & audio generation and editing)](https://github.com/magichourhq/magic-hour-mcp) — MCP, hosted at https://mcp.magichour.ai/ , account required (OAuth or API key), generation uses credits; Apache-2.0
 
 ### 11. CAD, BIM, Engineering, Geospatial & Maps
 

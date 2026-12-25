@@ -282,6 +282,7 @@
 - [YouTube MCP（频道、视频、播放列表检索）](https://github.com/tubeagentkit/youtube-mcp)
 - [Unsplash MCP（图片检索）](https://github.com/hellokaton/unsplash-mcp-server)
 - [VideoDB Agent Toolkit（视频数据库工具）](https://github.com/video-db/agent-toolkit)
+- [Magic Hour MCP（图片、视频和音频生成与编辑）](https://github.com/magichourhq/magic-hour-mcp) — MCP，云端 https://mcp.magichour.ai/ ，需账号（OAuth 或 API Key），生成会消耗额度；Apache-2.0
 
 ### 11. CAD、BIM、工程、地理空间与地图
 
