@@ -1,8 +1,39 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-05T05:07:37Z",
-  "total": 4,
+  "updated_at": "2026-12-28T06:40:40Z",
+  "total": 5,
   "candidates": [
+    {
+      "repo_slug": "xwdeshenghuo/ai-subscription-buying-guide",
+      "repo_url": "https://github.com/xwdeshenghuo/ai-subscription-buying-guide",
+      "title": "xwdeshenghuo/ai-subscription-buying-guide",
+      "description": "AI subscription buying guides in Chinese: ChatGPT Plus / Claude / Gemini pricing, payment failures, renewal and account-safety checklists.",
+      "language": "HTML",
+      "license_spdx": null,
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "ai-subscription",
+        "buying-guide",
+        "chatgpt-plus",
+        "chinese",
+        "claude",
+        "gemini",
+        "price-comparison"
+      ],
+      "archived": false,
+      "fork": false,
+      "default_branch": "main",
+      "homepage": "https://shukaplanet.com",
+      "pushed_at": "2026-12-23T01:52:34Z",
+      "created_at": "2026-11-15T15:32:45Z",
+      "submission_id": "CS-58dc56a7a6f6c0c50b63849bacd87f4d",
+      "submitted_at": "2026-12-28T06:40:40Z",
+      "reason": "📦 工具中文名\n数卡星球（AI订阅比价与选购指南）\n\n🏷️ 建议分类\n目录、Skills 与通用 AI 工具适配\n📝 这个工具能做什么\n中文 AI 订阅比价站：聚合 ChatGPT Plus / Gemini / Claude Pro 等公开报价，逐条标注来源与核价日期，并提供付款失败、续费等排障指南，帮助用户选购前比价避坑。README 明示欢迎 Issue 补充，故按模板自荐。\n\n利益披露（自荐）：本人运营数卡星球，并自营 16688 店 S833876，有直接商业利益：ChatGPT Plus ¥118/月、Gemini ¥117/月、Claude Pro ¥153.36/月。无增值税发票，封号风险不质保。契合度请维护者判断，不合范围请直接关闭。不付费、不求互链。",
+      "source": "community_submission",
+      "review_status": "pending",
+      "verified_by_auto": true
+    },
     {
       "repo_slug": "manningyangs/AI-Shovel-Collection",
       "repo_url": "https://github.com/manningyangs/AI-Shovel-Collection",
