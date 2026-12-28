@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:21:58Z",
+  "updated_at": "2026-12-28T06:40:06Z",
   "data_points": 62,
   "history_days_covered": 31,
   "top_stars": [
@@ -8,7 +8,7 @@
       "repo_slug": "anthropics/skills",
       "repo_url": "https://github.com/anthropics/skills",
       "title": "skills",
-      "stars": 212894,
+      "stars": 212899,
       "stars_growth": null,
       "lang": "Python",
       "pushed_at": "2026-12-22T19:50:01Z"
@@ -38,7 +38,7 @@
       "repo_slug": "microsoft/playwright-mcp",
       "repo_url": "https://github.com/microsoft/playwright-mcp",
       "title": "playwright-mcp",
-      "stars": 41561,
+      "stars": 41563,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-26T00:58:04Z"
@@ -71,14 +71,14 @@
       "stars": 29150,
       "stars_growth": null,
       "lang": "Python",
-      "pushed_at": "2026-12-28T05:42:47Z"
+      "pushed_at": "2026-12-28T06:35:31Z"
     },
     {
       "rank": 8,
       "repo_slug": "pascalorg/editor",
       "repo_url": "https://github.com/pascalorg/editor",
       "title": "editor",
-      "stars": 26989,
+      "stars": 26990,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-28T04:57:13Z"
@@ -88,7 +88,7 @@
       "repo_slug": "apify/apify-mcp-server",
       "repo_url": "https://github.com/apify/apify-mcp-server",
       "title": "apify-mcp-server",
-      "stars": 22809,
+      "stars": 22810,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-27T23:11:47Z"
@@ -168,7 +168,7 @@
       "repo_slug": "firecrawl/firecrawl-mcp-server",
       "repo_url": "https://github.com/firecrawl/firecrawl-mcp-server",
       "title": "firecrawl-mcp-server",
-      "stars": 8152,
+      "stars": 8153,
       "stars_growth": null,
       "lang": "JavaScript",
       "pushed_at": "2026-12-28T05:17:52Z"
@@ -210,8 +210,8 @@
       "repo_slug": "anthropics/skills",
       "repo_url": "https://github.com/anthropics/skills",
       "title": "skills",
-      "stars": 212894,
-      "stars_growth": 2576,
+      "stars": 212899,
+      "stars_growth": 2581,
       "lang": "Python",
       "pushed_at": "2026-12-22T19:50:01Z"
     },
@@ -220,8 +220,8 @@
       "repo_slug": "apify/apify-mcp-server",
       "repo_url": "https://github.com/apify/apify-mcp-server",
       "title": "apify-mcp-server",
-      "stars": 22809,
-      "stars_growth": 1027,
+      "stars": 22810,
+      "stars_growth": 1028,
       "lang": "TypeScript",
       "pushed_at": "2026-12-27T23:11:47Z"
     },
@@ -230,8 +230,8 @@
       "repo_slug": "pascalorg/editor",
       "repo_url": "https://github.com/pascalorg/editor",
       "title": "editor",
-      "stars": 26989,
-      "stars_growth": 447,
+      "stars": 26990,
+      "stars_growth": 448,
       "lang": "TypeScript",
       "pushed_at": "2026-12-28T04:57:13Z"
     },
@@ -250,8 +250,8 @@
       "repo_slug": "microsoft/playwright-mcp",
       "repo_url": "https://github.com/microsoft/playwright-mcp",
       "title": "playwright-mcp",
-      "stars": 41561,
-      "stars_growth": 276,
+      "stars": 41563,
+      "stars_growth": 278,
       "lang": "TypeScript",
       "pushed_at": "2026-12-26T00:58:04Z"
     },
@@ -303,7 +303,7 @@
       "stars": 29150,
       "stars_growth": 79,
       "lang": "Python",
-      "pushed_at": "2026-12-28T05:42:47Z"
+      "pushed_at": "2026-12-28T06:35:31Z"
     },
     {
       "rank": 11,
@@ -350,8 +350,8 @@
       "repo_slug": "firecrawl/firecrawl-mcp-server",
       "repo_url": "https://github.com/firecrawl/firecrawl-mcp-server",
       "title": "firecrawl-mcp-server",
-      "stars": 8152,
-      "stars_growth": 36,
+      "stars": 8153,
+      "stars_growth": 37,
       "lang": "JavaScript",
       "pushed_at": "2026-12-28T05:17:52Z"
     },
@@ -412,8 +412,8 @@
       "repo_slug": "anthropics/skills",
       "repo_url": "https://github.com/anthropics/skills",
       "title": "skills",
-      "stars": 212894,
-      "stars_growth": 11251,
+      "stars": 212899,
+      "stars_growth": 11256,
       "lang": "Python",
       "pushed_at": "2026-12-22T19:50:01Z"
     },
@@ -422,8 +422,8 @@
       "repo_slug": "apify/apify-mcp-server",
       "repo_url": "https://github.com/apify/apify-mcp-server",
       "title": "apify-mcp-server",
-      "stars": 22809,
-      "stars_growth": 4580,
+      "stars": 22810,
+      "stars_growth": 4581,
       "lang": "TypeScript",
       "pushed_at": "2026-12-27T23:11:47Z"
     },
@@ -442,8 +442,8 @@
       "repo_slug": "microsoft/playwright-mcp",
       "repo_url": "https://github.com/microsoft/playwright-mcp",
       "title": "playwright-mcp",
-      "stars": 41561,
-      "stars_growth": 1331,
+      "stars": 41563,
+      "stars_growth": 1333,
       "lang": "TypeScript",
       "pushed_at": "2026-12-26T00:58:04Z"
     },
@@ -452,8 +452,8 @@
       "repo_slug": "pascalorg/editor",
       "repo_url": "https://github.com/pascalorg/editor",
       "title": "editor",
-      "stars": 26989,
-      "stars_growth": 1149,
+      "stars": 26990,
+      "stars_growth": 1150,
       "lang": "TypeScript",
       "pushed_at": "2026-12-28T04:57:13Z"
     },
@@ -505,7 +505,7 @@
       "stars": 29150,
       "stars_growth": 357,
       "lang": "Python",
-      "pushed_at": "2026-12-28T05:42:47Z"
+      "pushed_at": "2026-12-28T06:35:31Z"
     },
     {
       "rank": 11,
@@ -532,8 +532,8 @@
       "repo_slug": "firecrawl/firecrawl-mcp-server",
       "repo_url": "https://github.com/firecrawl/firecrawl-mcp-server",
       "title": "firecrawl-mcp-server",
-      "stars": 8152,
-      "stars_growth": 216,
+      "stars": 8153,
+      "stars_growth": 217,
       "lang": "JavaScript",
       "pushed_at": "2026-12-28T05:17:52Z"
     },
@@ -625,7 +625,7 @@
       "repo_slug": "anthropics/skills",
       "repo_url": "https://github.com/anthropics/skills",
       "title": "skills",
-      "stars": 212894,
+      "stars": 212899,
       "stars_growth": null,
       "lang": "Python",
       "pushed_at": "2026-12-22T19:50:01Z",
@@ -636,7 +636,7 @@
       "repo_slug": "apify/apify-mcp-server",
       "repo_url": "https://github.com/apify/apify-mcp-server",
       "title": "apify-mcp-server",
-      "stars": 22809,
+      "stars": 22810,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-27T23:11:47Z",
@@ -691,7 +691,7 @@
       "repo_slug": "firecrawl/firecrawl-mcp-server",
       "repo_url": "https://github.com/firecrawl/firecrawl-mcp-server",
       "title": "firecrawl-mcp-server",
-      "stars": 8152,
+      "stars": 8153,
       "stars_growth": null,
       "lang": "JavaScript",
       "pushed_at": "2026-12-28T05:17:52Z",
@@ -713,7 +713,7 @@
       "repo_slug": "microsoft/playwright-mcp",
       "repo_url": "https://github.com/microsoft/playwright-mcp",
       "title": "playwright-mcp",
-      "stars": 41561,
+      "stars": 41563,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-26T00:58:04Z",
@@ -735,7 +735,7 @@
       "repo_slug": "orkas-ai/orkas",
       "repo_url": "https://github.com/orkas-ai/orkas",
       "title": "Orkas",
-      "stars": 5506,
+      "stars": 5507,
       "stars_growth": null,
       "lang": "JavaScript",
       "pushed_at": "2026-12-28T06:02:04Z",
@@ -746,7 +746,7 @@
       "repo_slug": "pascalorg/editor",
       "repo_url": "https://github.com/pascalorg/editor",
       "title": "editor",
-      "stars": 26989,
+      "stars": 26990,
       "stars_growth": null,
       "lang": "TypeScript",
       "pushed_at": "2026-12-28T04:57:13Z",
@@ -760,7 +760,7 @@
       "stars": 29150,
       "stars_growth": null,
       "lang": "Python",
-      "pushed_at": "2026-12-28T05:42:47Z",
+      "pushed_at": "2026-12-28T06:35:31Z",
       "activity_score": 18.0
     },
     {
