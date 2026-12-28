@@ -283,6 +283,7 @@ This section is especially important for Chinese-speaking users. Some projects a
 - [Unsplash MCP (image search)](https://github.com/hellokaton/unsplash-mcp-server)
 - [VideoDB Agent Toolkit (video database tools)](https://github.com/video-db/agent-toolkit)
 - [Magic Hour MCP (image, video & audio generation and editing)](https://github.com/magichourhq/magic-hour-mcp) — MCP, hosted at https://mcp.magichour.ai/ , account required (OAuth or API key), generation uses credits; Apache-2.0
+- [MartLLM MCP (video, image, music and speech generation from one key)](https://github.com/AL-Global-Org/martllm) — MCP, hosted at https://api.martllm.com/mcp/connect (browser sign-in) or https://api.martllm.com/mcp (API key); catalog and price tools need no account at https://api.martllm.com/mcp/public ; generation spends prepaid credit; setup repo MIT
 
 ### 11. CAD, BIM, Engineering, Geospatial & Maps
 
