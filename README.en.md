@@ -244,6 +244,7 @@ Below is the seed list from the initial round of discovery. Names use "project /
 - [X/Twitter Scraper (search, profile & media retrieval)](https://github.com/Xquik-dev/x-twitter-scraper)
 - [Ghost MCP (Ghost CMS)](https://github.com/MFYDev/ghost-mcp)
 - [Webflow MCP Server (Webflow site data API)](https://github.com/webflow/mcp-server)
+- [BulkPublish MCP (schedule and publish posts to 15 social networks)](https://github.com/bulkpublish/bulkpublish-ai-toolkit) — [BulkPublish](https://www.bulkpublish.com), MCP + Skill, hosted at https://mcp.bulkpublish.com/mcp ; account required, free plan available; can publish publicly to live social accounts, so review posts first; toolkit is MIT
 
 ### 9A. China Platform Adapters (separate list)
 

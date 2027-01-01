@@ -244,6 +244,7 @@
 - [X/Twitter Scraper（搜索、资料与媒体获取）](https://github.com/Xquik-dev/x-twitter-scraper)
 - [Ghost MCP（Ghost 内容管理系统）](https://github.com/MFYDev/ghost-mcp)
 - [Webflow MCP Server（Webflow 网站数据接口）](https://github.com/webflow/mcp-server)
+- [BulkPublish MCP（15 个社交平台的内容排期与发布）](https://github.com/bulkpublish/bulkpublish-ai-toolkit) — [BulkPublish](https://www.bulkpublish.com)，MCP + Skill，云端 https://mcp.bulkpublish.com/mcp ，需账号，有免费套餐；可向真实社交账号公开发布内容，发布前请人工确认；工具包 MIT
 
 ### 9A. 中国本土平台适配（单独列出）
 
