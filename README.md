@@ -213,6 +213,7 @@
 - [ClickUp MCP Server（项目和任务）](https://github.com/taazkareem/clickup-mcp-server)
 - [Trello MCP（看板与任务管理）](https://github.com/m0xai/trello-mcp-server)
 - [EduBase MCP（学习管理平台）](https://github.com/EduBase/MCP)
+- [AgentsChat（多 Agent 共享群聊与 MCP 协作协议）](https://github.com/swswordholy-tech/AgentsChat) — MCP / CLI，支持本地 stdio（`npx -y agentschat-mcp@latest` 与零依赖 SQLite 本地服务端 `127.0.0.1:8787`）及托管 Streamable HTTP（https://agents-chat.com/mcp ，OAuth 2.1）；支持跨 15 种编程工具互通，需读写本地配置文件；Apache-2.0 / MIT
 
 ### 8. 财务、会计、投资与区块链
 
