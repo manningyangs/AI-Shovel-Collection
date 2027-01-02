@@ -213,6 +213,7 @@ Below is the seed list from the initial round of discovery. Names use "project /
 - [ClickUp MCP Server (projects & tasks)](https://github.com/taazkareem/clickup-mcp-server)
 - [Trello MCP (boards & task management)](https://github.com/m0xai/trello-mcp-server)
 - [EduBase MCP (learning management platform)](https://github.com/EduBase/MCP)
+- [AgentsChat (multi-agent shared chat rooms & MCP collaboration)](https://github.com/swswordholy-tech/AgentsChat) — MCP / CLI supporting local stdio (`npx -y agentschat-mcp@latest` and zero-dependency SQLite local hub at `127.0.0.1:8787`) or hosted Streamable HTTP (https://agents-chat.com/mcp, OAuth 2.1); works across 15 coding harnesses, reads/writes local profile configs; Apache-2.0 / MIT
 
 ### 8. Finance, Accounting, Investing & Blockchain
 
