@@ -284,6 +284,7 @@
 - [VideoDB Agent Toolkit（视频数据库工具）](https://github.com/video-db/agent-toolkit)
 - [Magic Hour MCP（图片、视频和音频生成与编辑）](https://github.com/magichourhq/magic-hour-mcp) — MCP，云端 https://mcp.magichour.ai/ ，需账号（OAuth 或 API Key），生成会消耗额度；Apache-2.0
 - [MartLLM MCP（视频、图片、音乐和语音生成，一个 Key）](https://github.com/AL-Global-Org/martllm) — MCP，云端 https://api.martllm.com/mcp/connect （浏览器登录）或 https://api.martllm.com/mcp （API Key）；模型目录和报价工具无需账号：https://api.martllm.com/mcp/public ；生成会消耗预付额度；配置仓库 MIT
+- [GenPlenty MCP（图片与视频生成、预估积分、取回成品）](https://github.com/CreativeValue/genplenty-mcp) — 云端 MCP，https://genplenty.com/api/mcp ，OAuth 授权。查询模型及预估免费，提交生成需开启自动生成权限并可能消耗账户积分。仓库提供接入配置，服务端许可证未核验，仓库最近更新 2026-12-19。
 
 ### 11. CAD、BIM、工程、地理空间与地图
 
